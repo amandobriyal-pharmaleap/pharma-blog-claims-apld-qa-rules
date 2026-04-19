@@ -1,0 +1,4 @@
+patient_id,days_supply,claim_id
+1,30,C1
+2,-7,C2
+2,28,C3
