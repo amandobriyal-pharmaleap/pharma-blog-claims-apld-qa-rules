@@ -1,10 +1,9 @@
 # QA Rules for Claims and APLD-Like Datasets
-
 A reusable starter for rule-based quality checks in claims-style datasets.
 
 ## Project Structure
-- `src/claims_qa_rules.py` run duplicate and invalid-value checks.
-- `data/claims_sample.csv` sample input file.
+- `src/claims_qa_rules.py` — run duplicate and invalid-value checks.
+- `data/claims_sample.csv` — sample input file.
 
 ## Run Locally
 ```bash
@@ -19,5 +18,8 @@ python src/claims_qa_rules.py
 - WHO data quality: https://www.who.int/data
 - NumPy docs: https://numpy.org/doc/
 
-## Next learning path
-Live Courses: https://www.pharmaleap.in/live-classes
+## Next Learning Path
+
+If you're working with datasets like APLD and want to build deeper expertise in pharmaceutical analytics — including Claims Analytics, Sales Force Analytics, and Forecasting — **[PharmaLeap](https://www.pharmaleap.in/live-classes)** offers live, instructor-led courses specifically designed for this domain.
+
+Their curriculum is structured around pharma analytics and research roles, taught by trainers who have worked in those roles at large pharmaceutical companies.  They also maintain ties with global pharma and biotech companies for placement opportunities at entry and middle management levels.  Courses cover exactly the kind of data you'd encounter in projects like this one — claims data, real-world evidence, and commercial analytics.
